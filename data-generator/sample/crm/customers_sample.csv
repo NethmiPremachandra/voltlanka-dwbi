@@ -1,0 +1,51 @@
+customer_id,full_name,email,phone,nic_number,address_city,district,province,registration_date,membership_tier,customer_status,last_updated_date
+C00001,Lavanya Nadarajah,lavanya.nadarajah69@yahoo.com,0748709066,199869562932,Galle,Galle,Southern,2025-05-20,Basic,Active,2025-05-20
+C00002,Sanduni Senanayake,sanduni.senanayake20@gmail.com,070-1710830,196472601012,Ampara,Ampara,Eastern,23/04/2024,Basic,Active,2024-04-23
+C00003,Pradeep De Silva,pradeep.desilva5@hotmail.com,076-0384071,198409577207,Ratnapura,Ratnapura,Sabaragamuwa,05-Sep-2025,Basic,Active,2025-09-05
+C00004,Prasanna Perera,prasanna.perera48@yahoo.com,0788921068,196713356850,Negombo,Gampaha,Western,26-Dec-2025,Basic,Active,2025-12-26
+C00005,Madhavi Herath,madhavi.herath99@hotmail.com,0746380460,200359399196,Nugegoda,Colombo,Western,2025-06-03,Basic,Active,2025-06-03
+C00006,Nirmala Maheswaran,nirmala.maheswaran54@gmail.com,0784027070,198858213189,Batticaloa,Batticaloa,Eastern,2023-07-12,Basic,Active,2023-07-12
+C00007,Rizwan Marikar,,0751137431,196931318312,Bandarawela,Badulla,Uva,2025-06-27,Basic,Active,2025-06-27
+C00008,Hasini Gunawardena,hasini.gunawardena71@yahoo.com,0778837203,198213494494,Anuradhapura,Anuradhapura,North Central,2023-11-03,Basic,Active,2023-11-03
+C00009,Thushara Selvarajah,thushara.selvarajah87@hotmail.com,0716397978,198760374488,Kandy,Kandy,Central,2023-04-17,Basic,Active,2023-04-17
+C00010,Sachini Abeywickrama,sachini.abeywickrama17@gmail.com,0708897486,198716810424,Colombo,Colombo,Western,04-Dec-2023,Basic,Active,2023-12-04
+C00011,Thilini Amarasinghe,thilini.amarasinghe39@yahoo.com,0746627847,197772746143,Galle,Galle,Southern,2023-04-29,Basic,Active,2023-04-29
+C00012,Dilshan Ratnayake,dilshan.ratnayake5@hotmail.com,0776215738,199669799812,Bandarawela,Badulla,Uva,2023-04-29,Basic,Active,2023-04-29
+C00013,Nuwan Ratnayake,nuwan.ratnayake36@yahoo.com,0723093167,198108419004,Anuradhapura,Anuradhapura,North Central,2025-03-25,Basic,Active,2025-03-25
+C00014,Tharindu Gunawardena,tharindu.gunawardena98@gmail.com,0765988957,197569116024,Matale,Matale,Central,2024-12-23,Basic,Inactive,2024-12-23
+C00015,Gayan Herath,gayan.herath62@yahoo.com,0742704554,199215845469,Panadura,Kalutara,Western,2023-06-06,Basic,Active,2023-06-06
+C00016,Sanduni Jayawardena,sanduni.jayawardena43@yahoo.com,0723135902,200204832959,Puttalam,Puttalam,North Western,2025-10-05,Basic,Suspended,2025-10-05
+C00017,Upul Jayawardena,upul.jayawardena18@gmail.com,0700598967,198578815266,Nugegoda,COLOMBO,WESTERN,2026-02-01,Silver,Active,2026-02-01
+C00018,Dinusha Weerasinghe,dinusha.weerasinghe71@gmail.com,0707523883,200170904370,Kalutara,Kalutara,Western,2023-06-23,Basic,Active,2023-06-23
+C00019,Dilshan Abeywickrama,dilshan.abeywickrama58@gmail.com,0758998928,197723393417,Vavuniya,Vavuniya,Northern,2025-10-21,Basic,Active,2025-10-21
+C00020,Kumari Fernando,kumari.fernando11@hotmail.com,0710275495,200007968961,Matara,Matara,Southern,21/09/2025,Silver,Active,2025-09-21
+C00021,Ruwan Amarasinghe,ruwan.amarasinghe64@outlook.com,0760274784,197280609463,Hambantota,Hambantota,Southern,2025-08-18,Basic,Active,2025-08-18
+C00022,Tharindu Dissanayake,tharindu.dissanayake74@yahoo.com,0776213896,198558106238,Galle,Galle,Southern,30/07/2024,Basic,Active,2024-07-30
+C00023,Pradeep Senanayake,pradeep.senanayake76@outlook.com,0713362932,198735121182,Ampara,Ampara,Eastern,2025-11-01,Silver,Active,2025-11-01
+C04482,Hafsa Hameed,hafsa.hameed35@yahoo.com,0782564803,199732700906,Chilaw,Puttalam,North Western,2023-08-16,Basic,Active,2023-08-16
+C00024,Nirmala Krishnan,nirmala.krishnan45@yahoo.com,0765991254,199068500032,Ampara,Ampara,Eastern,2025-05-25,Silver,Active,2025-05-25
+C00025,Lakmal Abeywickrama,lakmal.abeywickrama85@outlook.com,078-9832096,197155818785,Jaffna,Jaffna,Northern,2023-09-17,Basic,Active,2023-09-17
+C00026,Sathya Balasingam,sathya.balasingam7@gmail.com,0721460447,199525271974,Batticaloa,Batticaloa,Eastern,2024-04-18,Silver,Active,2024-04-18
+C00027,Rangika Jayawardena,rangika.jayawardena57@yahoo.com,0787578825,197701775235,Dambulla,Matale,Central,2025-11-10,Basic,Active,2025-11-10
+C00028,Sanduni Ratnayake,sanduni.ratnayake40@outlook.com,0744434299,198473041217,Nugegoda,Colombo,Western,2026-02-23,Silver,Active,2026-02-23
+C00029,Tharindu Silva,tharindu.silva88@gmail.com,0727897465,200018213539,Kadawatha,Gampaha,Western,2025-10-13,Silver,Active,2025-10-13
+C00030,Chamara Karunaratne,chamara.karunaratne51@gmail.com,0754582672,198603784231,Dehiwala,Colombo,Western,2024-09-29,Basic,Active,2024-09-29
+C00031,Vijay Nadarajah,vijay.nadarajah71@hotmail.com,,196413760684,Bandarawela,Badulla,Uva,2023-10-04,Basic,Inactive,2023-10-04
+C00032,Nuwan Amarasinghe,nuwan.amarasinghe73@gmail.com,0776522742,200321313320,Gampaha,Gampaha,Western,23/01/2025,Basic,Active,2025-01-23
+C00033,Rizwan Hameed,rizwan.hameed85@outlook.com,0756798353,196700191371,Kalutara,Kalutara,Western,2025-02-06,Silver,Active,2025-02-06
+C00034,Chamara De Silva,chamara.desilva67@yahoo.com,0763107088,198925474593,Ratnapura,Ratnapura,Sabaragamuwa,2023-06-15,Basic,Active,2023-06-15
+C00035,Nimal Abeywickrama,nimal.abeywickrama50@hotmail.com,0705645594,198428811339,Colombo,colombo,western,20/02/2024,Silver,Active,2024-02-20
+C00036,Malsha Karunaratne,malsha.karunaratne96@yahoo.com,0745836513,196669521855,Galle,Galle,Southern,2023-12-06,Silver,Active,2023-12-06
+C00037,Nadeeka Abeywickrama,nadeeka.abeywickrama43@gmail.com,0716190864,198356875039,Badulla,Badulla,Uva,24/11/2024,Basic,Active,2024-11-24
+C00038,Gayan Silva,gayan.silva18@gmail.com,,198774602245,Dehiwala,Colombo,Western,2025-05-07,Basic,Active,2025-05-07
+C00039,Dilshan Weerasinghe,dilshan.weerasinghe43@hotmail.com,0717797174,196854367675,Dehiwala,Colombo,Western,2025-11-02,Basic,Active,2025-11-02
+C00040,Dinusha Perera,dinusha.perera77@hotmail.com,0753648486,198667435259,Dambulla,Matale,Central,2025-05-03,Basic,Active,2025-05-03
+C00041,Lakmal Gunawardena,lakmal.gunawardena88@hotmail.com,0749139744,200367355528,Dambulla,Matale,Central,2024-08-13,Basic,Active,2024-08-13
+C00042,Nirmala Thiyagarajah,nirmala.thiyagarajah93@outlook.com,0742411680,198212999779,Badulla,Badulla,Uva,2023-10-28,Silver,Inactive,2023-10-28
+C00043,Suresh Thiyagarajah,suresh.thiyagarajah27@hotmail.com,0765076794,199131163672,Matara,Matara,Southern,2025-03-14,Basic,Active,2025-03-14
+C00044,Malsha Samarasinghe,malsha.samarasinghe77@gmail.com,0767589310,196408365226,Tangalle,Hambantota,Southern,03/01/2025,Basic,Active,2025-01-03
+C00045,Ruwan Abeywickrama,ruwan.abeywickrama99@hotmail.com,0727710758,196259724212,Negombo,Gampaha,Western,2024-09-09,Basic,Active,2024-09-09
+C00046,Upul Weerasinghe,upul.weerasinghe92@gmail.com,0778262047,199882671848,Hambantota,Hambantota,Southern,2026-02-15,Gold,Active,2026-02-15
+C00047,Oshadi Fernando,oshadi.fernando83@yahoo.com,0706060548,197919826612,Bandarawela,Badulla,Uva,2023-09-20,Silver,Active,2023-09-20
+C00048,Ruwan Perera,ruwan.perera31@hotmail.com,0700685799,199856681863,Trincomalee,Trincomalee,Eastern,2025-03-07,Silver,Active,2025-03-07
+C00049,Mohamed Hameed,mohamed.hameed38@hotmail.com,0717238968,199517546643,Nuwara Eliya,Nuwara Eliya,Central,26-Jan-2025,Basic,Active,2025-01-26

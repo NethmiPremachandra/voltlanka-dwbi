@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="VoltLanka_DW"
+  DTS:DTSID="{885AA9E9-63D5-4248-A931-763DA78459CC}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=LAPTOP-UFLI34PS\SQLEXPRESS;Initial Catalog=VoltLanka_DW;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-Package-{885AA9E9-63D5-4248-A931-763DA78459CC}LAPTOP-UFLI34PS\SQLEXPRESS.VoltLanka_DW;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

@@ -1,0 +1,101 @@
+payment_id,session_id,payment_method,card_network,payment_channel,amount_lkr,payment_status,paid_time
+1,1,Card,Visa,App,2001.87,Paid,2025-01-01 07:04:27
+2,2,Cash at Station,,Walk-in,3139.33,Paid,2025-01-01 08:12:21
+3,3,Mobile Wallet,,App,421.08,Paid,2025-01-01 04:12:17
+4,4,App Credit,,App,1824.69,Paid,2025-01-01 06:08:06
+5,5,Mobile Wallet,,App,3228.30,Paid,2025-01-01 04:06:32
+6,6,Card,Mastercard,App,2434.06,Paid,2025-01-01 05:16:47
+7,7,Mobile Wallet,,App,391.17,Paid,2025-01-03 10:57:13
+8,8,Cash at Station,,Walk-in,1615.77,Paid,2025-01-01 05:50:18
+9,9,Card,Visa,RFID Card,5755.45,Paid,2025-01-01 06:33:24
+10,10,App Credit,,App,1903.34,Paid,2025-01-01 06:48:05
+11,11,Mobile Wallet,,RFID Card,7230.10,Paid,2025-01-01 07:48:19
+12,12,Card,Visa,RFID Card,1951.84,Failed,2025-01-01 11:10:09
+13,12,Card,Visa,RFID Card,1951.84,Paid,2025-01-01 11:15:06
+14,13,Card,Mastercard,RFID Card,4978.93,Paid,2025-01-01 06:49:47
+15,14,Card,Visa,RFID Card,566.69,Paid,2025-01-02 14:10:07
+16,15,Card,Visa,RFID Card,5205.57,Refunded,2025-01-01 15:02:28
+17,16,Mobile Wallet,,App,4661.94,Paid,2025-01-01 07:21:56
+18,17,Card,Mastercard,App,207.82,Paid,2025-01-01 07:57:19
+19,18,App Credit,,Walk-in,1589.22,Paid,2025-01-01 07:16:02
+20,19,Card,Mastercard,App,1518.54,Paid,2025-01-01 09:17:02
+21,20,Cash at Station,,Walk-in,7410.16,Paid,2025-01-01 18:10:46
+22,21,App Credit,,App,4912.63,Paid,2025-01-01 07:41:34
+23,22,Card,Visa,App,8474.76,Paid,2025-01-01 08:00:29
+24,23,Card,Mastercard,RFID Card,7207.73,Paid,2025-01-01 08:32:56
+25,24,Card,Visa,App,11952.22,Paid,2025-01-01 07:58:49
+26,25,Mobile Wallet,,RFID Card,581.74,Paid,2025-01-01 09:26:17
+27,26,App Credit,,App,6611.30,Paid,2025-01-01 08:44:00
+28,27,Mobile Wallet,,App,3921.85,Paid,2025-01-03 09:13:52
+29,28,App Credit,,RFID Card,85.25,Paid,2025-01-01 07:51:26
+30,29,App Credit,,App,660.98,Paid,2025-01-01 09:47:30
+31,30,Card,Visa,App,3857.42,Paid,2025-01-01 08:24:24
+32,31,App Credit,,RFID Card,409.22,Paid,2025-01-01 09:09:08
+33,32,Mobile Wallet,,App,2732.00,Paid,2025-01-01 08:06:19
+34,33,Card,Visa,RFID Card,3840.90,Paid,2025-01-01 08:43:18
+35,34,Cash at Station,,Walk-in,10727.26,Paid,2025-01-01 08:56:19
+36,35,Card,Mastercard,RFID Card,7723.93,Paid,2025-01-01 09:46:25
+37,36,Card,Mastercard,RFID Card,2861.26,Paid,2025-01-01 08:45:02
+38,37,Card,Visa,App,275.82,Paid,2025-01-01 10:36:37
+39,38,Mobile Wallet,,App,5085.52,Paid,2025-01-01 09:35:29
+40,39,Card,Visa,RFID Card,6779.81,Paid,2025-01-01 09:56:08
+41,40,App Credit,,App,3642.66,Paid,2025-01-01 09:04:49
+42,41,Card,Mastercard,Walk-in,4146.28,Paid,2025-01-01 09:45:49
+43,42,App Credit,,RFID Card,7262.19,Paid,2025-01-01 10:07:07
+44,43,Cash at Station,,Walk-in,8105.13,Paid,2025-01-01 09:11:02
+45,44,Card,Visa,RFID Card,2469.79,Paid,2025-01-01 13:22:08
+46,45,App Credit,,App,2819.30,Paid,2025-01-01 09:35:38
+47,46,Mobile Wallet,,App,298.89,Paid,2025-01-01 10:02:27
+48,47,App Credit,,Walk-in,2714.00,Paid,2025-01-01 09:51:18
+49,48,App Credit,,App,1313.87,Paid,2025-01-01 12:03:15
+50,49,Cash at Station,,Walk-in,3912.23,Paid,2025-01-01 10:20:47
+51,50,Mobile Wallet,,App,1642.91,Paid,2025-01-01 13:12:34
+52,51,Mobile Wallet,,RFID Card,2853.24,Paid,2025-01-01 15:47:30
+53,52,Card,Mastercard,App,5831.69,Paid,2025-01-01 11:33:27
+54,53,App Credit,,RFID Card,2478.94,Paid,2025-01-01 14:41:11
+55,54,App Credit,,App,1956.79,Paid,2025-01-01 10:21:02
+56,55,Mobile Wallet,,Walk-in,3478.58,Paid,2025-01-01 11:13:33
+57,56,Card,Mastercard,Walk-in,7400.08,Paid,2025-01-01 10:58:16
+58,57,Card,Mastercard,RFID Card,4090.00,Paid,2025-01-01 11:04:39
+59,58,Mobile Wallet,,App,6614.02,Refunded,2025-01-01 11:40:24
+60,59,App Credit,,App,235.62,Paid,2025-01-01 11:30:01
+61,60,Cash at Station,,Walk-in,205.71,Paid,2025-01-01 13:30:43
+62,61,Card,Visa,App,5869.02,Paid,2025-01-01 11:47:09
+63,62,Card,Mastercard,App,5917.88,Paid,2025-01-01 11:56:36
+64,63,App Credit,,RFID Card,2116.92,Paid,2025-01-01 14:48:36
+65,64,App Credit,,RFID Card,4768.50,Paid,2025-01-01 12:01:31
+66,65,Mobile Wallet,,App,2262.12,Paid,2025-01-01 11:41:20
+67,66,App Credit,,App,3883.73,Paid,2025-01-01 12:13:49
+68,67,Mobile Wallet,,App,196.35,Paid,2025-01-01 11:59:34
+69,68,Cash at Station,,Walk-in,96.64,Paid,2025-01-01 12:03:04
+70,69,Card,Visa,App,4617.40,Paid,2025-01-01 12:38:28
+71,70,App Credit,,App,373.46,Paid,2025-01-01 14:47:59
+72,71,App Credit,,App,4527.68,Paid,2025-01-01 21:15:54
+73,72,App Credit,,RFID Card,3187.59,Paid,2025-01-01 12:21:14
+74,73,Cash at Station,,Walk-in,2778.07,Paid,2025-01-01 17:06:47
+75,74,Mobile Wallet,,App,6187.11,Paid,2025-01-01 13:17:54
+76,75,Card,Mastercard,RFID Card,2565.95,Paid,2025-01-01 12:27:35
+77,76,App Credit,,App,4105.87,Paid,2025-01-01 13:52:06
+78,77,Mobile Wallet,,App,4162.86,Paid,2025-01-01 12:48:35
+79,78,Mobile Wallet,,RFID Card,3026.58,Paid,2025-01-01 18:29:52
+80,79,App Credit,,App,3164.52,Paid,2025-01-01 13:08:49
+81,80,Mobile Wallet,,App,228.57,Paid,2025-01-01 13:33:57
+82,81,Mobile Wallet,,Walk-in,1347.41,Paid,2025-01-01 12:57:07
+83,82,App Credit,,App,5722.47,Paid,2025-01-01 14:06:48
+84,83,App Credit,,App,4131.83,Paid,2025-01-01 21:42:42
+85,84,App Credit,,RFID Card,2446.73,Paid,2025-01-01 17:50:23
+86,85,Mobile Wallet,,RFID Card,3002.81,Paid,2025-01-01 18:41:31
+87,86,Card,Mastercard,App,3313.38,Paid,2025-01-01 14:10:41
+88,87,Card,Visa,App,283.02,Paid,2025-01-01 14:26:47
+89,88,Card,Mastercard,RFID Card,3847.27,Paid,2025-01-01 14:08:53
+90,89,App Credit,,Walk-in,3338.16,Paid,2025-01-01 13:56:50
+91,90,Card,Mastercard,App,4198.56,Paid,2025-01-01 14:30:30
+92,91,Cash at Station,,Walk-in,2788.81,Paid,2025-01-01 20:21:46
+93,92,Card,Mastercard,App,4967.03,Paid,2025-01-02 19:49:47
+94,93,Card,Mastercard,App,4605.49,Paid,2025-01-01 15:27:16
+95,94,Card,Mastercard,App,346.53,Paid,2025-01-01 15:59:03
+96,95,Mobile Wallet,,App,2280.29,Paid,2025-01-01 18:47:08
+97,96,Mobile Wallet,,App,5752.38,Paid,2025-01-01 15:47:12
+98,97,Mobile Wallet,,App,6104.85,Paid,2025-01-01 16:00:16
+99,98,Mobile Wallet,,RFID Card,1812.41,Paid,2025-01-01 15:57:18
+100,99,Card,Mastercard,RFID Card,360.80,Paid,2025-01-01 18:15:31

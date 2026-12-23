@@ -1,0 +1,139 @@
+{
+  "promotions": [
+    {
+      "promo_id": "P01",
+      "promo_name": "New Year Boost",
+      "discount_type": "Percentage",
+      "discount_value": 10,
+      "start_date": "2025-01-01",
+      "end_date": "2025-01-15",
+      "eligible_tier": "All"
+    },
+    {
+      "promo_id": "P02",
+      "promo_name": "Thai Pongal Special",
+      "discount_type": "Percentage",
+      "discount_value": 8,
+      "start_date": "2025-01-13",
+      "end_date": "2025-01-16",
+      "eligible_tier": "All"
+    },
+    {
+      "promo_id": "P03",
+      "promo_name": "Avurudu Festive Charge",
+      "discount_type": "Percentage",
+      "discount_value": 15,
+      "start_date": "2025-04-10",
+      "end_date": "2025-04-20",
+      "eligible_tier": "All"
+    },
+    {
+      "promo_id": "P04",
+      "promo_name": "Vesak Glow",
+      "discount_type": "Percentage",
+      "discount_value": 10,
+      "start_date": "2025-05-10",
+      "end_date": "2025-05-14",
+      "eligible_tier": "All"
+    },
+    {
+      "promo_id": "P05",
+      "promo_name": "Silver Saver 2025",
+      "discount_type": "Percentage",
+      "discount_value": 5,
+      "start_date": "2025-02-01",
+      "end_date": "2025-12-31",
+      "eligible_tier": "Silver"
+    },
+    {
+      "promo_id": "P06",
+      "promo_name": "Gold Member Perk",
+      "discount_type": "Percentage",
+      "discount_value": 8,
+      "start_date": "2025-01-01",
+      "end_date": "2026-12-31",
+      "eligible_tier": "Gold"
+    },
+    {
+      "promo_id": "P07",
+      "promo_name": "Night Owl Credit",
+      "discount_type": "Fixed",
+      "discount_value": 100,
+      "start_date": "2025-06-01",
+      "end_date": "2025-08-31",
+      "eligible_tier": "All"
+    },
+    {
+      "promo_id": "P08",
+      "promo_name": "Poson Poya Offer",
+      "discount_type": "Percentage",
+      "discount_value": 7,
+      "start_date": "2025-06-09",
+      "end_date": "2025-06-12",
+      "eligible_tier": "All"
+    },
+    {
+      "promo_id": "P09",
+      "promo_name": "First Charge Welcome",
+      "discount_type": "Percentage",
+      "discount_value": 20,
+      "start_date": "2025-01-01",
+      "end_date": "2026-12-31",
+      "eligible_tier": "Basic"
+    },
+    {
+      "promo_id": "P10",
+      "promo_name": "Referral Credit",
+      "discount_type": "Fixed",
+      "discount_value": 200,
+      "start_date": "2025-03-01",
+      "end_date": "2026-03-31",
+      "eligible_tier": "All"
+    },
+    {
+      "promo_id": "P11",
+      "promo_name": "Mid-Year Sale",
+      "discount_type": "Percentage",
+      "discount_value": 12,
+      "start_date": "2025-07-01",
+      "end_date": "2025-07-31",
+      "eligible_tier": "All"
+    },
+    {
+      "promo_id": "P12",
+      "promo_name": "Christmas Cheer",
+      "discount_type": "Percentage",
+      "discount_value": 10,
+      "start_date": "2025-12-20",
+      "end_date": "2025-12-31",
+      "eligible_tier": "All"
+    },
+    {
+      "promo_id": "P13",
+      "promo_name": "New Year 2026 Boost",
+      "discount_type": "Percentage",
+      "discount_value": 10,
+      "start_date": "2026-01-01",
+      "end_date": "2026-01-15",
+      "eligible_tier": "All"
+    },
+    {
+      "promo_id": "P14",
+      "promo_name": "Silver Saver 2026",
+      "discount_type": "Percentage",
+      "discount_value": 6,
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "eligible_tier": "Silver"
+    },
+    {
+      "promo_id": "P15",
+      "promo_name": "Fast Lane Credit",
+      "discount_type": "Fixed",
+      "discount_value": 150,
+      "start_date": "2025-09-01",
+      "end_date": "2025-11-30",
+      "eligible_tier": "All"
+    }
+  ]
+}

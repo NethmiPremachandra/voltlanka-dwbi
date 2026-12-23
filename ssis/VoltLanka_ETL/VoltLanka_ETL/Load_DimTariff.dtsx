@@ -1,0 +1,1358 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="12/5/2026 7:47:56 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="LAPTOP-UFLI34PS"
+  DTS:CreatorName="LAPTOP-UFLI34PS\User"
+  DTS:DTSID="{52EC1221-7909-4E04-A92C-09D1774173E8}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="16.0.5685.0"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="Load_DimTariff"
+  DTS:PackageType="5"
+  DTS:VersionBuild="5"
+  DTS:VersionGUID="{7F7253B0-46F1-410A-9255-F537E9A72E6D}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\DFT Load DimTariff"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{FB497AD3-840C-470A-953D-08B6BE3EC59A}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="DFT Load DimTariff"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\DFT Load DimTariff\Data Conversion"
+              componentClassID="Microsoft.DataConvert"
+              contactInfo="Data Conversion;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Data Conversion"
+              name="Data Conversion"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DFT Load DimTariff\Data Conversion.Inputs[Data Conversion Input]"
+                  name="Data Conversion Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\Data Conversion.Inputs[Data Conversion Input].Columns[id]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="id"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[id]" />
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\Data Conversion.Inputs[Data Conversion Input].Columns[TariffName]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="TariffName"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[TariffName]" />
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\Data Conversion.Inputs[Data Conversion Input].Columns[ChargerType]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="ChargerType"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[ChargerType]" />
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\Data Conversion.Inputs[Data Conversion Input].Columns[PeakRatePerKwh]"
+                      cachedDataType="decimal"
+                      cachedName="PeakRatePerKwh"
+                      cachedScale="10"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[PeakRatePerKwh]" />
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\Data Conversion.Inputs[Data Conversion Input].Columns[OffPeakRatePerKwh]"
+                      cachedDataType="decimal"
+                      cachedName="OffPeakRatePerKwh"
+                      cachedScale="10"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[OffPeakRatePerKwh]" />
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\Data Conversion.Inputs[Data Conversion Input].Columns[IdleFeePerMinute]"
+                      cachedDataType="decimal"
+                      cachedName="IdleFeePerMinute"
+                      cachedScale="10"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[IdleFeePerMinute]" />
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\Data Conversion.Inputs[Data Conversion Input].Columns[ValidFrom]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="ValidFrom"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[ValidFrom]" />
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\Data Conversion.Inputs[Data Conversion Input].Columns[ValidTo]"
+                      cachedDataType="dbTimeStamp"
+                      cachedName="ValidTo"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[ValidTo]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output]"
+                  exclusionGroup="1"
+                  name="Data Conversion Output"
+                  synchronousInputId="Package\DFT Load DimTariff\Data Conversion.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of id]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="5"
+                      lineageId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of id]"
+                      name="Copy of id"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[id]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of TariffName]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="50"
+                      lineageId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of TariffName]"
+                      name="Copy of TariffName"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[TariffName]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of ChargerType]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      length="15"
+                      lineageId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of ChargerType]"
+                      name="Copy of ChargerType"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[ChargerType]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of PeakRatePerKwh]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of PeakRatePerKwh]"
+                      name="Copy of PeakRatePerKwh"
+                      precision="8"
+                      scale="2"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[PeakRatePerKwh]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of OffPeakRatePerKwh]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of OffPeakRatePerKwh]"
+                      name="Copy of OffPeakRatePerKwh"
+                      precision="8"
+                      scale="2"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[OffPeakRatePerKwh]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of IdleFeePerMinute]"
+                      dataType="numeric"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of IdleFeePerMinute]"
+                      name="Copy of IdleFeePerMinute"
+                      precision="6"
+                      scale="2"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[IdleFeePerMinute]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of ValidFrom]"
+                      dataType="date"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of ValidFrom]"
+                      name="Copy of ValidFrom"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[ValidFrom]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of ValidTo]"
+                      dataType="date"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of ValidTo]"
+                      name="Copy of ValidTo"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the input column used as the source of data for the conversion."
+                          name="SourceInputColumnLineageID">#{Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[ValidTo]}</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Data Conversion Error Output"
+                  synchronousInputId="Package\DFT Load DimTariff\Data Conversion.Inputs[Data Conversion Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT Load DimTariff\Derived Column"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="Derived Column"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DFT Load DimTariff\Derived Column.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\Derived Column.Inputs[Derived Column Input].Columns[id]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="id"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[id]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[TRIM](#{Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[id]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">TRIM(id)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\Derived Column.Inputs[Derived Column Input].Columns[TariffName]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="TariffName"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[TariffName]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[TRIM](#{Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[TariffName]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">TRIM(TariffName)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\Derived Column.Inputs[Derived Column Input].Columns[ChargerType]"
+                      cachedDataType="wstr"
+                      cachedLength="255"
+                      cachedName="ChargerType"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[ChargerType]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[TRIM](#{Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[ChargerType]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">TRIM(ChargerType)</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT Load DimTariff\Derived Column.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\DFT Load DimTariff\Derived Column.Inputs[Derived Column Input]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT Load DimTariff\Derived Column.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\DFT Load DimTariff\Derived Column.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT Load DimTariff\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT Load DimTariff\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT Load DimTariff\Lookup"
+              componentClassID="Microsoft.Lookup"
+              contactInfo="Lookup;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;6"
+              description="Joins additional columns to the data flow by looking up values in a table. For example, join to the 'employee id' column the employees table to get 'hire date' and 'employee name'. We recommend this transformation when the lookup table can fit into memory."
+              name="Lookup"
+              usesDispositions="true"
+              version="6">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Specifies the SQL statement that generates the lookup table."
+                  expressionType="Notify"
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT TariffID FROM dbo.DimTariff</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies a SQL statement that uses parameters to generate the lookup table."
+                  expressionType="Notify"
+                  name="SqlCommandParam"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from (SELECT TariffID FROM dbo.DimTariff) [refTable]
+where [refTable].[TariffID] = ?</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the type of connection used to access the reference dataset."
+                  name="ConnectionType"
+                  typeConverter="LookupConnectionType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the cache type of the lookup table."
+                  name="CacheType"
+                  typeConverter="CacheType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies how the Lookup transformation handles rows without matching entries in the reference data set."
+                  name="NoMatchBehavior"
+                  typeConverter="LookupNoMatchBehavior">1</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the percentage of the cache that is allocated for rows with no matching entries in the reference dataset."
+                  name="NoMatchCachePercentage">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Maximum Memory Usage for Reference Cache on a 32 bit platform."
+                  name="MaxMemoryUsage">25</property>
+                <property
+                  dataType="System.Int64"
+                  description="Maximum Memory Usage for Reference Cache on a 64 bit platform."
+                  name="MaxMemoryUsage64">25</property>
+                <property
+                  dataType="System.String"
+                  description="Indicates whether to reference metadata in an XML format."
+                  name="ReferenceMetadataXml">&lt;referenceMetadata&gt;&lt;referenceColumns&gt;&lt;referenceColumn name="TariffID" dataType="DT_STR" length="5" precision="0" scale="0" codePage="1252"/&gt;&lt;/referenceColumns&gt;&lt;/referenceMetadata&gt;</property>
+                <property
+                  containsID="true"
+                  dataType="System.String"
+                  description="Specifies the list of lineage identifiers that map to the parameters that the SQL statement in the SQLCommand property uses. Entries in the list are separated by semicolons."
+                  name="ParameterMap">#{Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of id]};</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Determines whether duplicate keys in the reference data should be treated as errors when full cache mode is used."
+                  name="TreatDuplicateKeysAsError">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DFT Load DimTariff\Lookup.Connections[OleDbConnection]"
+                  connectionManagerID="{885AA9E9-63D5-4248-A931-763DA78459CC}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[VoltLanka_DW]"
+                  description="Connection manager used to access lookup data."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DFT Load DimTariff\Lookup.Inputs[Lookup Input]"
+                  name="Lookup Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\Lookup.Inputs[Lookup Input].Columns[Copy of id]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="5"
+                      cachedName="Copy of id"
+                      lineageId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of id]">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table that a column joins."
+                          name="JoinToReferenceColumn">TariffID</property>
+                        <property
+                          dataType="System.Null"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn" />
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT Load DimTariff\Lookup.Outputs[Lookup Match Output]"
+                  errorOrTruncationOperation="Lookup"
+                  exclusionGroup="1"
+                  name="Lookup Match Output"
+                  synchronousInputId="Package\DFT Load DimTariff\Lookup.Inputs[Lookup Input]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT Load DimTariff\Lookup.Outputs[Lookup No Match Output]"
+                  description="The Lookup output that handles rows with no matching entries in the reference dataset. Use this output when the NoMatchBehavior property is set to &quot;Send rows with no matching entries to the no match output.&quot;"
+                  exclusionGroup="1"
+                  name="Lookup No Match Output"
+                  synchronousInputId="Package\DFT Load DimTariff\Lookup.Inputs[Lookup Input]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT Load DimTariff\Lookup.Outputs[Lookup Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Lookup Error Output"
+                  synchronousInputId="Package\DFT Load DimTariff\Lookup.Inputs[Lookup Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\Lookup.Outputs[Lookup Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT Load DimTariff\Lookup.Outputs[Lookup Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\Lookup.Outputs[Lookup Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT Load DimTariff\Lookup.Outputs[Lookup Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT Load DimTariff\OLE DB Destination"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="OLE DB Destination"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[dbo].[DimTariff]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DFT Load DimTariff\OLE DB Destination.Connections[OleDbConnection]"
+                  connectionManagerID="{885AA9E9-63D5-4248-A931-763DA78459CC}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[VoltLanka_DW]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Copy of id]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="5"
+                      cachedName="Copy of id"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[TariffID]"
+                      lineageId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of id]" />
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Copy of TariffName]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="Copy of TariffName"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[TariffName]"
+                      lineageId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of TariffName]" />
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Copy of ChargerType]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="15"
+                      cachedName="Copy of ChargerType"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[ChargerType]"
+                      lineageId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of ChargerType]" />
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Copy of PeakRatePerKwh]"
+                      cachedDataType="numeric"
+                      cachedName="Copy of PeakRatePerKwh"
+                      cachedPrecision="8"
+                      cachedScale="2"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[PeakRatePerKWh]"
+                      lineageId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of PeakRatePerKwh]" />
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Copy of OffPeakRatePerKwh]"
+                      cachedDataType="numeric"
+                      cachedName="Copy of OffPeakRatePerKwh"
+                      cachedPrecision="8"
+                      cachedScale="2"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[OffPeakRatePerKWh]"
+                      lineageId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of OffPeakRatePerKwh]" />
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Copy of IdleFeePerMinute]"
+                      cachedDataType="numeric"
+                      cachedName="Copy of IdleFeePerMinute"
+                      cachedPrecision="6"
+                      cachedScale="2"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[IdleFeePerMinute]"
+                      lineageId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of IdleFeePerMinute]" />
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Copy of ValidFrom]"
+                      cachedDataType="date"
+                      cachedName="Copy of ValidFrom"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[ValidFrom]"
+                      lineageId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of ValidFrom]" />
+                    <inputColumn
+                      refId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Copy of ValidTo]"
+                      cachedDataType="date"
+                      cachedName="Copy of ValidTo"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[ValidTo]"
+                      lineageId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output].Columns[Copy of ValidTo]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[TariffKey]"
+                      dataType="i4"
+                      name="TariffKey" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[TariffID]"
+                      codePage="1252"
+                      dataType="str"
+                      length="5"
+                      name="TariffID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[TariffName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="TariffName" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[ChargerType]"
+                      codePage="1252"
+                      dataType="str"
+                      length="15"
+                      name="ChargerType" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[PeakRatePerKWh]"
+                      dataType="numeric"
+                      name="PeakRatePerKWh"
+                      precision="8"
+                      scale="2" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[OffPeakRatePerKWh]"
+                      dataType="numeric"
+                      name="OffPeakRatePerKWh"
+                      precision="8"
+                      scale="2" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[IdleFeePerMinute]"
+                      dataType="numeric"
+                      name="IdleFeePerMinute"
+                      precision="6"
+                      scale="2" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[ValidFrom]"
+                      dataType="dbDate"
+                      name="ValidFrom" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[ValidTo]"
+                      dataType="dbDate"
+                      name="ValidTo" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT Load DimTariff\OLE DB Destination.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT Load DimTariff\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT Load DimTariff\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT Load DimTariff\XML Source"
+              componentClassID="Microsoft.ManagedComponentHost"
+              contactInfo="Extracts data from an XML file. For example, extract catalog data from an XML file that represents catalogs and catalog items. Before using, specify the schema and generate an output for each XML element.;Microsoft Corporation;Microsoft SQL Server; Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;2"
+              description="Extracts data from an XML file. For example, extract catalog data from an XML file that represents catalogs and catalog items. Before using, specify the schema and generate an output for each XML element."
+              name="XML Source"
+              usesDispositions="true"
+              version="2">
+              <properties>
+                <property
+                  dataType="System.String"
+                  name="UserComponentTypeName">Microsoft.XmlSourceAdapter</property>
+                <property
+                  dataType="System.String"
+                  description="The XML data used by the XML source adapter."
+                  expressionType="Notify"
+                  name="XMLData">D:\videoo\files\VoltLanka_Sources\VoltLanka_Sources\04_pricing\tariffs.xml</property>
+                <property
+                  dataType="System.String"
+                  description="The variable used by the XML source adapter to specify XML data."
+                  name="XMLDataVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Defines how the XML source adapter gets XML data."
+                  name="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="The XML schema definition used by the XML source adapter."
+                  expressionType="Notify"
+                  name="XMLSchemaDefinition">D:\videoo\files\VoltLanka_Sources\VoltLanka_Sources\04_pricing\tariffs.xsd</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Identifies whether or not to use inline schema."
+                  name="UseInlineSchema">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Defines how XML integer types are mapped."
+                  name="XMLIntegerMapping"
+                  typeConverter="Microsoft.SqlServer.Dts.Pipeline.XmlSourceAdapter+XMLIntegerMappingConverter">0</property>
+              </properties>
+              <outputs>
+                <output
+                  refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff]"
+                  name="Tariff">
+                  <properties>
+                    <property
+                      dataType="System.String"
+                      description="Identifies the rowset associated with the output."
+                      name="RowsetID">Tariff</property>
+                  </properties>
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[id]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].ExternalColumns[id]"
+                      length="255"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[id]"
+                      name="id"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[TariffName]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].ExternalColumns[TariffName]"
+                      length="255"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[TariffName]"
+                      name="TariffName"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[ChargerType]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].ExternalColumns[ChargerType]"
+                      length="255"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[ChargerType]"
+                      name="ChargerType"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[PeakRatePerKwh]"
+                      dataType="decimal"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].ExternalColumns[PeakRatePerKwh]"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[PeakRatePerKwh]"
+                      name="PeakRatePerKwh"
+                      scale="10"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[OffPeakRatePerKwh]"
+                      dataType="decimal"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].ExternalColumns[OffPeakRatePerKwh]"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[OffPeakRatePerKwh]"
+                      name="OffPeakRatePerKwh"
+                      scale="10"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[IdleFeePerMinute]"
+                      dataType="decimal"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].ExternalColumns[IdleFeePerMinute]"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[IdleFeePerMinute]"
+                      name="IdleFeePerMinute"
+                      scale="10"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[ValidFrom]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].ExternalColumns[ValidFrom]"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[ValidFrom]"
+                      name="ValidFrom"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[ValidTo]"
+                      dataType="dbTimeStamp"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].ExternalColumns[ValidTo]"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].Columns[ValidTo]"
+                      name="ValidTo"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].ExternalColumns[id]"
+                      dataType="wstr"
+                      length="255"
+                      name="id">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          name="CLRType">System.String</property>
+                      </properties>
+                    </externalMetadataColumn>
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].ExternalColumns[TariffName]"
+                      dataType="wstr"
+                      length="255"
+                      name="TariffName">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          name="CLRType">System.String</property>
+                      </properties>
+                    </externalMetadataColumn>
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].ExternalColumns[ChargerType]"
+                      dataType="wstr"
+                      length="255"
+                      name="ChargerType">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          name="CLRType">System.String</property>
+                      </properties>
+                    </externalMetadataColumn>
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].ExternalColumns[PeakRatePerKwh]"
+                      dataType="decimal"
+                      name="PeakRatePerKwh"
+                      scale="10">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          name="CLRType">System.Decimal</property>
+                      </properties>
+                    </externalMetadataColumn>
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].ExternalColumns[OffPeakRatePerKwh]"
+                      dataType="decimal"
+                      name="OffPeakRatePerKwh"
+                      scale="10">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          name="CLRType">System.Decimal</property>
+                      </properties>
+                    </externalMetadataColumn>
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].ExternalColumns[IdleFeePerMinute]"
+                      dataType="decimal"
+                      name="IdleFeePerMinute"
+                      scale="10">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          name="CLRType">System.Decimal</property>
+                      </properties>
+                    </externalMetadataColumn>
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].ExternalColumns[ValidFrom]"
+                      dataType="dbTimeStamp"
+                      name="ValidFrom">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          name="CLRType">System.DateTime</property>
+                      </properties>
+                    </externalMetadataColumn>
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff].ExternalColumns[ValidTo]"
+                      dataType="dbTimeStamp"
+                      name="ValidTo">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          name="CLRType">System.DateTime</property>
+                      </properties>
+                    </externalMetadataColumn>
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output]"
+                  isErrorOut="true"
+                  name="Tariff Error Output">
+                  <properties>
+                    <property
+                      dataType="System.String"
+                      description="Identifies the rowset associated with the output."
+                      name="RowsetID">Tariff</property>
+                  </properties>
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[id]"
+                      dataType="nText"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].ExternalColumns[id]"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[id]"
+                      name="id" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[TariffName]"
+                      dataType="nText"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].ExternalColumns[TariffName]"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[TariffName]"
+                      name="TariffName" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[ChargerType]"
+                      dataType="nText"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].ExternalColumns[ChargerType]"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[ChargerType]"
+                      name="ChargerType" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[PeakRatePerKwh]"
+                      dataType="nText"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].ExternalColumns[PeakRatePerKwh]"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[PeakRatePerKwh]"
+                      name="PeakRatePerKwh" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[OffPeakRatePerKwh]"
+                      dataType="nText"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].ExternalColumns[OffPeakRatePerKwh]"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[OffPeakRatePerKwh]"
+                      name="OffPeakRatePerKwh" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[IdleFeePerMinute]"
+                      dataType="nText"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].ExternalColumns[IdleFeePerMinute]"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[IdleFeePerMinute]"
+                      name="IdleFeePerMinute" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[ValidFrom]"
+                      dataType="nText"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].ExternalColumns[ValidFrom]"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[ValidFrom]"
+                      name="ValidFrom" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[ValidTo]"
+                      dataType="nText"
+                      externalMetadataColumnId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].ExternalColumns[ValidTo]"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[ValidTo]"
+                      name="ValidTo" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].ExternalColumns[id]"
+                      dataType="nText"
+                      name="id" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].ExternalColumns[TariffName]"
+                      dataType="nText"
+                      name="TariffName" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].ExternalColumns[ChargerType]"
+                      dataType="nText"
+                      name="ChargerType" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].ExternalColumns[PeakRatePerKwh]"
+                      dataType="nText"
+                      name="PeakRatePerKwh" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].ExternalColumns[OffPeakRatePerKwh]"
+                      dataType="nText"
+                      name="OffPeakRatePerKwh" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].ExternalColumns[IdleFeePerMinute]"
+                      dataType="nText"
+                      name="IdleFeePerMinute" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].ExternalColumns[ValidFrom]"
+                      dataType="nText"
+                      name="ValidFrom" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff Error Output].ExternalColumns[ValidTo]"
+                      dataType="nText"
+                      name="ValidTo" />
+                  </externalMetadataColumns>
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\DFT Load DimTariff.Paths[Data Conversion Output]"
+              endId="Package\DFT Load DimTariff\Lookup.Inputs[Lookup Input]"
+              name="Data Conversion Output"
+              startId="Package\DFT Load DimTariff\Data Conversion.Outputs[Data Conversion Output]" />
+            <path
+              refId="Package\DFT Load DimTariff.Paths[Derived Column Output]"
+              endId="Package\DFT Load DimTariff\Data Conversion.Inputs[Data Conversion Input]"
+              name="Derived Column Output"
+              startId="Package\DFT Load DimTariff\Derived Column.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\DFT Load DimTariff.Paths[Lookup No Match Output]"
+              endId="Package\DFT Load DimTariff\OLE DB Destination.Inputs[OLE DB Destination Input]"
+              name="Lookup No Match Output"
+              startId="Package\DFT Load DimTariff\Lookup.Outputs[Lookup No Match Output]" />
+            <path
+              refId="Package\DFT Load DimTariff.Paths[Tariff]"
+              endId="Package\DFT Load DimTariff\Derived Column.Inputs[Derived Column Input]"
+              name="Tariff"
+              startId="Package\DFT Load DimTariff\XML Source.Outputs[Tariff]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
+        <NodeLayout
+          Size="171,42"
+          Id="Package\DFT Load DimTariff"
+          TopLeft="161,76" />
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\DFT Load DimTariff">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="134,42"
+          Id="Package\DFT Load DimTariff\XML Source"
+          TopLeft="69,49" />
+        <NodeLayout
+          Size="154,42"
+          Id="Package\DFT Load DimTariff\Derived Column"
+          TopLeft="131,127" />
+        <EdgeLayout
+          Id="Package\DFT Load DimTariff.Paths[Tariff]"
+          TopLeft="136,91">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="72,36"
+              Start="0,0"
+              End="72,28.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,14" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,14"
+                    Point2="0,18"
+                    Point3="4,18" />
+                  <mssgle:LineSegment
+                    End="68,18" />
+                  <mssgle:CubicBezierSegment
+                    Point1="68,18"
+                    Point2="72,18"
+                    Point3="72,22" />
+                  <mssgle:LineSegment
+                    End="72,28.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="156,42"
+          Id="Package\DFT Load DimTariff\Data Conversion"
+          TopLeft="196,218" />
+        <EdgeLayout
+          Id="Package\DFT Load DimTariff.Paths[Derived Column Output]"
+          TopLeft="208,169">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="66,49"
+              Start="0,0"
+              End="66,41.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,20.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,20.5"
+                    Point2="0,24.5"
+                    Point3="4,24.5" />
+                  <mssgle:LineSegment
+                    End="62,24.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="62,24.5"
+                    Point2="66,24.5"
+                    Point3="66,28.5" />
+                  <mssgle:LineSegment
+                    End="66,41.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="113,42"
+          Id="Package\DFT Load DimTariff\Lookup"
+          TopLeft="286,305" />
+        <EdgeLayout
+          Id="Package\DFT Load DimTariff.Paths[Data Conversion Output]"
+          TopLeft="274,260">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="68.5,45"
+              Start="0,0"
+              End="68.5,37.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,18.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,18.5"
+                    Point2="0,22.5"
+                    Point3="4,22.5" />
+                  <mssgle:LineSegment
+                    End="64.5,22.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="64.5,22.5"
+                    Point2="68.5,22.5"
+                    Point3="68.5,26.5" />
+                  <mssgle:LineSegment
+                    End="68.5,37.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="171,42"
+          Id="Package\DFT Load DimTariff\OLE DB Destination"
+          TopLeft="295,393" />
+        <EdgeLayout
+          Id="Package\DFT Load DimTariff.Paths[Lookup No Match Output]"
+          TopLeft="342.5,347">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="38,46"
+              Start="0,0"
+              End="38,38.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,19" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,19"
+                    Point2="0,23"
+                    Point3="4,23" />
+                  <mssgle:LineSegment
+                    End="34,23" />
+                  <mssgle:CubicBezierSegment
+                    Point1="34,23"
+                    Point2="38,23"
+                    Point3="38,27" />
+                  <mssgle:LineSegment
+                    End="38,38.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-36.80638671875,28,111.6127734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT Load DimTariff\Lookup">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:boolean">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string"></Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:int">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT Load DimTariff\OLE DB Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>

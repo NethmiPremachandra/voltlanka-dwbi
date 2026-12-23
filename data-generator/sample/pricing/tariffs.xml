@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Tariffs>
+  <Tariff id="T01">
+    <TariffName>AC Slow Standard P1</TariffName>
+    <ChargerType>AC Slow</ChargerType>
+    <PeakRatePerKwh>85.00</PeakRatePerKwh>
+    <OffPeakRatePerKwh>65.00</OffPeakRatePerKwh>
+    <IdleFeePerMinute>0.00</IdleFeePerMinute>
+    <ValidFrom>2025-01-01</ValidFrom>
+    <ValidTo>2025-04-30</ValidTo>
+  </Tariff>
+  <Tariff id="T02">
+    <TariffName>DC Fast Standard P1</TariffName>
+    <ChargerType>DC Fast</ChargerType>
+    <PeakRatePerKwh>140.00</PeakRatePerKwh>
+    <OffPeakRatePerKwh>115.00</OffPeakRatePerKwh>
+    <IdleFeePerMinute>10.00</IdleFeePerMinute>
+    <ValidFrom>2025-01-01</ValidFrom>
+    <ValidTo>2025-04-30</ValidTo>
+  </Tariff>
+  <Tariff id="T03">
+    <TariffName>DC Ultra Fast Standard P1</TariffName>
+    <ChargerType>DC Ultra Fast</ChargerType>
+    <PeakRatePerKwh>175.00</PeakRatePerKwh>
+    <OffPeakRatePerKwh>145.00</OffPeakRatePerKwh>
+    <IdleFeePerMinute>15.00</IdleFeePerMinute>
+    <ValidFrom>2025-01-01</ValidFrom>
+    <ValidTo>2025-04-30</ValidTo>
+  </Tariff>
+  <Tariff id="T04">
+    <TariffName>AC Slow Standard P2</TariffName>
+    <ChargerType>AC Slow</ChargerType>
+    <PeakRatePerKwh>90.10</PeakRatePerKwh>
+    <OffPeakRatePerKwh>68.90</OffPeakRatePerKwh>
+    <IdleFeePerMinute>0.00</IdleFeePerMinute>
+    <ValidFrom>2025-05-01</ValidFrom>
+    <ValidTo>2025-09-30</ValidTo>
+  </Tariff>
+  <Tariff id="T05">
+    <TariffName>DC Fast Standard P2</TariffName>
+    <ChargerType>DC Fast</ChargerType>
+    <PeakRatePerKwh>148.40</PeakRatePerKwh>
+    <OffPeakRatePerKwh>121.90</OffPeakRatePerKwh>
+    <IdleFeePerMinute>10.60</IdleFeePerMinute>
+    <ValidFrom>2025-05-01</ValidFrom>
+    <ValidTo>2025-09-30</ValidTo>
+  </Tariff>
+  <Tariff id="T06">
+    <TariffName>DC Ultra Fast Standard P2</TariffName>
+    <ChargerType>DC Ultra Fast</ChargerType>
+    <PeakRatePerKwh>185.50</PeakRatePerKwh>
+    <OffPeakRatePerKwh>153.70</OffPeakRatePerKwh>
+    <IdleFeePerMinute>15.90</IdleFeePerMinute>
+    <ValidFrom>2025-05-01</ValidFrom>
+    <ValidTo>2025-09-30</ValidTo>
+  </Tariff>
+  <Tariff id="T07">
+    <TariffName>AC Slow Standard P3</TariffName>
+    <ChargerType>AC Slow</ChargerType>
+    <PeakRatePerKwh>92.65</PeakRatePerKwh>
+    <OffPeakRatePerKwh>70.85</OffPeakRatePerKwh>
+    <IdleFeePerMinute>0.00</IdleFeePerMinute>
+    <ValidFrom>2025-10-01</ValidFrom>
+    <ValidTo>2025-12-31</ValidTo>
+  </Tariff>
+  <Tariff id="T08">
+    <TariffName>DC Fast Standard P3</TariffName>
+    <ChargerType>DC Fast</ChargerType>
+    <PeakRatePerKwh>152.60</PeakRatePerKwh>
+    <OffPeakRatePerKwh>125.35</OffPeakRatePerKwh>
+    <IdleFeePerMinute>10.90</IdleFeePerMinute>
+    <ValidFrom>2025-10-01</ValidFrom>
+    <ValidTo>2025-12-31</ValidTo>
+  </Tariff>
+  <Tariff id="T09">
+    <TariffName>DC Ultra Fast Standard P3</TariffName>
+    <ChargerType>DC Ultra Fast</ChargerType>
+    <PeakRatePerKwh>190.75</PeakRatePerKwh>
+    <OffPeakRatePerKwh>158.05</OffPeakRatePerKwh>
+    <IdleFeePerMinute>16.35</IdleFeePerMinute>
+    <ValidFrom>2025-10-01</ValidFrom>
+    <ValidTo>2025-12-31</ValidTo>
+  </Tariff>
+  <Tariff id="T10">
+    <TariffName>AC Slow Standard P4</TariffName>
+    <ChargerType>AC Slow</ChargerType>
+    <PeakRatePerKwh>96.05</PeakRatePerKwh>
+    <OffPeakRatePerKwh>73.45</OffPeakRatePerKwh>
+    <IdleFeePerMinute>0.00</IdleFeePerMinute>
+    <ValidFrom>2026-01-01</ValidFrom>
+    <ValidTo>2026-12-31</ValidTo>
+  </Tariff>
+  <Tariff id="T11">
+    <TariffName>DC Fast Standard P4</TariffName>
+    <ChargerType>DC Fast</ChargerType>
+    <PeakRatePerKwh>158.20</PeakRatePerKwh>
+    <OffPeakRatePerKwh>129.95</OffPeakRatePerKwh>
+    <IdleFeePerMinute>11.30</IdleFeePerMinute>
+    <ValidFrom>2026-01-01</ValidFrom>
+    <ValidTo>2026-12-31</ValidTo>
+  </Tariff>
+  <Tariff id="T12">
+    <TariffName>DC Ultra Fast Standard P4</TariffName>
+    <ChargerType>DC Ultra Fast</ChargerType>
+    <PeakRatePerKwh>197.75</PeakRatePerKwh>
+    <OffPeakRatePerKwh>163.85</OffPeakRatePerKwh>
+    <IdleFeePerMinute>16.95</IdleFeePerMinute>
+    <ValidFrom>2026-01-01</ValidFrom>
+    <ValidTo>2026-12-31</ValidTo>
+  </Tariff>
+</Tariffs>

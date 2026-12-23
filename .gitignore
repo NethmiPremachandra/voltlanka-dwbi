@@ -1,0 +1,19 @@
+# Visual Studio / SSIS / SSAS build output
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.dtproj.user
+*.ispac
+
+# Large or generated files (regenerate with data-generator/generate_voltlanka_data.py)
+VoltLanka_Sources.zip
+data-generator/output/
+*.bak
+*.mdf
+*.ldf
+
+# OS
+Thumbs.db
+.DS_Store
