@@ -52,7 +52,7 @@ Seeded Python generator (`data-generator/generate_voltlanka_data.py`) creates 15
 - [x] Billing OLTP database
 - [x] Data warehouse schema
 - [x] ETL: DimStation, DimCharger, DimTariff, DimPromotion, DimVehicle
-- [ ] ETL: DimCustomer (SCD Type 2)
+- [x] ETL: DimCustomer (SCD Type 2)
 - [ ] ETL: FactChargingSession, FactChargerDailySnapshot, accumulating fact update
 - [ ] SSAS cube and Excel OLAP demo
 - [ ] Power BI reports (matrix, cascading slicers, drill-down, drill-through)
