@@ -1,0 +1,3054 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="12/23/2026 3:26:20 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="LAPTOP-UFLI34PS"
+  DTS:CreatorName="LAPTOP-UFLI34PS\User"
+  DTS:DTSID="{03A2A00C-858E-48C6-8673-F0548FD55833}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="16.0.5685.0"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="Load_DimCustomer"
+  DTS:PackageType="5"
+  DTS:VersionBuild="8"
+  DTS:VersionGUID="{E2CB14C6-AC7B-4AD4-B4B5-2B94A755592C}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Flat_Customers]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{C720AF08-EB07-47A8-9C00-25CF326545F7}"
+      DTS:ObjectName="Flat_Customers">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x0022_"
+          DTS:CodePage="1252"
+          DTS:ConnectionString="D:\videoo\files\VoltLanka_Sources\VoltLanka_Sources\02_crm\customers_delta.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="10"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="customer_id"
+              DTS:DTSID="{B11C7F0D-D9E9-4DA0-BF91-DDA4029F3884}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="full_name"
+              DTS:DTSID="{60FAF9EE-7D91-4BB3-9DAF-1E072066A7C6}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="120"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="email"
+              DTS:DTSID="{3A4A2FD7-6EB6-4D26-A699-186261B8A59C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="20"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="phone"
+              DTS:DTSID="{EC6042E9-6C48-4EBC-8F00-26907FC6E458}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="15"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="nic_number"
+              DTS:DTSID="{3629000A-D447-4BE7-B39D-5CF4275A57F1}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="40"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="address_city"
+              DTS:DTSID="{5C23A96F-B239-4CA0-AE11-DB90F17479F9}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="40"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="district"
+              DTS:DTSID="{7600AB2B-7542-4647-8860-613CC37E6378}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="40"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="province"
+              DTS:DTSID="{FE14D947-95D5-4411-A13B-BAA82CF30EB3}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="12"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="registration_date"
+              DTS:DTSID="{507618A6-D9B8-479F-8200-B49ADB03E325}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="10"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="membership_tier"
+              DTS:DTSID="{8C069FDA-3A0E-4D91-B823-B9C7A9154103}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="12"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="customer_status"
+              DTS:DTSID="{EA2A2986-3E39-43CC-BA54-0FB7F26121C1}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:DataType="7"
+              DTS:TextQualified="True"
+              DTS:ObjectName="last_updated_date"
+              DTS:DTSID="{EE68B3CA-E705-4F79-BAB7-4937E8E14DFF}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\DFT Stage Customers"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{D27F348C-4B3B-46FF-8884-23EF077AEE94}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="DFT Stage Customers"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\DFT Stage Customers\Conditional Split"
+              componentClassID="Microsoft.ConditionalSplit"
+              contactInfo="Conditional Split;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Routes data rows to different outputs depending on the content of the data. Use conditions (SSIS expressions) to specify which rows are routed. For example, separate records that need to be cleaned from those that are ready to be loaded or route only a subset of records."
+              name="Conditional Split"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DFT Stage Customers\Conditional Split.Inputs[Conditional Split Input]"
+                  description="Input to the Conditional Split Transformation"
+                  name="Conditional Split Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Conditional Split.Inputs[Conditional Split Input].Columns[registration_date]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="12"
+                      cachedName="registration_date"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[registration_date]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT Stage Customers\Conditional Split.Outputs[ISO]"
+                  description="Output 1 of the Conditional Split Transformation"
+                  errorOrTruncationOperation="Computation"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="ISO"
+                  synchronousInputId="Package\DFT Stage Customers\Conditional Split.Inputs[Conditional Split Input]"
+                  truncationRowDisposition="FailComponent">
+                  <properties>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the expression. This expression version uses lineage identifiers instead of column names."
+                      name="Expression">[SUBSTRING](#{Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[registration_date]},5,1) == "-"</property>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the friendly version of the expression. This expression version uses column names."
+                      expressionType="Notify"
+                      name="FriendlyExpression">SUBSTRING(registration_date,5,1) == "-"</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the position of the condition in the list of conditions that the transformation evaluates. The evaluation order is from the lowest to the highest value."
+                      name="EvaluationOrder">0</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT Stage Customers\Conditional Split.Outputs[Slash]"
+                  description="Output 2 of the Conditional Split Transformation"
+                  errorOrTruncationOperation="Computation"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="Slash"
+                  synchronousInputId="Package\DFT Stage Customers\Conditional Split.Inputs[Conditional Split Input]"
+                  truncationRowDisposition="FailComponent">
+                  <properties>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the expression. This expression version uses lineage identifiers instead of column names."
+                      name="Expression">[FINDSTRING](#{Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[registration_date]},"/",1) &gt; 0</property>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the friendly version of the expression. This expression version uses column names."
+                      expressionType="Notify"
+                      name="FriendlyExpression">FINDSTRING(registration_date,"/",1) &gt; 0</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the position of the condition in the list of conditions that the transformation evaluates. The evaluation order is from the lowest to the highest value."
+                      name="EvaluationOrder">1</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT Stage Customers\Conditional Split.Outputs[MonthName]"
+                  description="Default Output of the Conditional Split Transformation"
+                  exclusionGroup="1"
+                  name="MonthName"
+                  synchronousInputId="Package\DFT Stage Customers\Conditional Split.Inputs[Conditional Split Input]">
+                  <properties>
+                    <property
+                      dataType="System.Boolean"
+                      name="IsDefaultOut">true</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT Stage Customers\Conditional Split.Outputs[Conditional Split Error Output]"
+                  description="Error Output of the Conditional Split Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Conditional Split Error Output"
+                  synchronousInputId="Package\DFT Stage Customers\Conditional Split.Inputs[Conditional Split Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT Stage Customers\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT Stage Customers\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT Stage Customers\DC ISO"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="DC ISO"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DFT Stage Customers\DC ISO.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\DC ISO.Inputs[Derived Column Input].Columns[registration_date]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="12"
+                      cachedName="registration_date"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[registration_date]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT Stage Customers\DC ISO.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\DFT Stage Customers\DC ISO.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\DC ISO.Outputs[Derived Column Output].Columns[RegDate]"
+                      dataType="dbDate"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT Stage Customers\DC ISO.Outputs[Derived Column Output].Columns[RegDate]"
+                      name="RegDate"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_DBDATE)#{Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[registration_date]}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_DBDATE)registration_date</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT Stage Customers\DC ISO.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\DFT Stage Customers\DC ISO.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\DC ISO.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT Stage Customers\DC ISO.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\DC ISO.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT Stage Customers\DC ISO.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT Stage Customers\DC MonthName"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="DC MonthName"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DFT Stage Customers\DC MonthName.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\DC MonthName.Inputs[Derived Column Input].Columns[registration_date]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="12"
+                      cachedName="registration_date"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[registration_date]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT Stage Customers\DC MonthName.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\DFT Stage Customers\DC MonthName.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\DC MonthName.Outputs[Derived Column Output].Columns[RegDate]"
+                      dataType="dbDate"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT Stage Customers\DC MonthName.Outputs[Derived Column Output].Columns[RegDate]"
+                      name="RegDate"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_DBDATE)([SUBSTRING](#{Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[registration_date]},8,4) + "-" + [RIGHT]("0" + (DT_WSTR,2)(([FINDSTRING]("JanFebMarAprMayJunJulAugSepOctNovDec",[SUBSTRING](#{Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[registration_date]},4,3),1) + 2) / 3),2) + "-" + [SUBSTRING](#{Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[registration_date]},1,2))</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_DBDATE)(SUBSTRING(registration_date,8,4) + "-" + RIGHT("0" + (DT_WSTR,2)((FINDSTRING("JanFebMarAprMayJunJulAugSepOctNovDec",SUBSTRING(registration_date,4,3),1) + 2) / 3),2) + "-" + SUBSTRING(registration_date,1,2))</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT Stage Customers\DC MonthName.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\DFT Stage Customers\DC MonthName.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\DC MonthName.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT Stage Customers\DC MonthName.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\DC MonthName.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT Stage Customers\DC MonthName.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT Stage Customers\DC Slash"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="DC Slash"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DFT Stage Customers\DC Slash.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\DC Slash.Inputs[Derived Column Input].Columns[registration_date]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="12"
+                      cachedName="registration_date"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[registration_date]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT Stage Customers\DC Slash.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\DFT Stage Customers\DC Slash.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\DC Slash.Outputs[Derived Column Output].Columns[RegDate]"
+                      dataType="dbDate"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT Stage Customers\DC Slash.Outputs[Derived Column Output].Columns[RegDate]"
+                      name="RegDate"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_DBDATE)([SUBSTRING](#{Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[registration_date]},7,4) + "-" + [SUBSTRING](#{Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[registration_date]},4,2) + "-" + [SUBSTRING](#{Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[registration_date]},1,2))</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_DBDATE)(SUBSTRING(registration_date,7,4) + "-" + SUBSTRING(registration_date,4,2) + "-" + SUBSTRING(registration_date,1,2))</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT Stage Customers\DC Slash.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\DFT Stage Customers\DC Slash.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\DC Slash.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT Stage Customers\DC Slash.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\DC Slash.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT Stage Customers\DC Slash.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT Stage Customers\Derived Column"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="Derived Column"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DFT Stage Customers\Derived Column.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Derived Column.Inputs[Derived Column Input].Columns[customer_id]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="10"
+                      cachedName="customer_id"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[customer_id]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_STR,10,1252)[TRIM](#{Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[customer_id]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_STR,10,1252)TRIM(customer_id)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Derived Column.Inputs[Derived Column Input].Columns[full_name]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="100"
+                      cachedName="full_name"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[full_name]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_STR,100,1252)[TRIM](#{Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[full_name]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_STR,100,1252)TRIM(full_name)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Derived Column.Inputs[Derived Column Input].Columns[email]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="120"
+                      cachedName="email"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[email]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_STR,120,1252)[TRIM](#{Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[email]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_STR,120,1252)TRIM(email)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Derived Column.Inputs[Derived Column Input].Columns[phone]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="20"
+                      cachedName="phone"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[phone]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_STR,20,1252)[REPLACE]([REPLACE]([TRIM](#{Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[phone]}),"-",""),"+94","0")</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_STR,20,1252)REPLACE(REPLACE(TRIM(phone),"-",""),"+94","0")</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Derived Column.Inputs[Derived Column Input].Columns[nic_number]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="15"
+                      cachedName="nic_number"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[nic_number]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_STR,15,1252)[TRIM](#{Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[nic_number]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_STR,15,1252)TRIM(nic_number)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Derived Column.Inputs[Derived Column Input].Columns[address_city]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="40"
+                      cachedName="address_city"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[address_city]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_STR,40,1252)[TRIM](#{Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[address_city]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_STR,40,1252)TRIM(address_city)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Derived Column.Inputs[Derived Column Input].Columns[district]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="40"
+                      cachedName="district"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[district]" />
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Derived Column.Inputs[Derived Column Input].Columns[membership_tier]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="10"
+                      cachedName="membership_tier"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[membership_tier]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_STR,10,1252)[TRIM](#{Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[membership_tier]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_STR,10,1252)TRIM(membership_tier)</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Derived Column.Inputs[Derived Column Input].Columns[customer_status]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="12"
+                      cachedName="customer_status"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[customer_status]"
+                      truncationRowDisposition="FailComponent"
+                      usageType="readWrite">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_STR,12,1252)[TRIM](#{Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[customer_status]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_STR,12,1252)TRIM(customer_status)</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT Stage Customers\Derived Column.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\DFT Stage Customers\Derived Column.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Derived Column.Outputs[Derived Column Output].Columns[DistrictKey]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      length="40"
+                      lineageId="Package\DFT Stage Customers\Derived Column.Outputs[Derived Column Output].Columns[DistrictKey]"
+                      name="DistrictKey"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(DT_WSTR,40)[UPPER]([TRIM](#{Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[district]}))</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(DT_WSTR,40)UPPER(TRIM(district))</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT Stage Customers\Derived Column.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\DFT Stage Customers\Derived Column.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT Stage Customers\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT Stage Customers\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT Stage Customers\Flat File Source"
+              componentClassID="Microsoft.FlatFileSource"
+              contactInfo="Flat File Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Flat File Source"
+              localeId="1033"
+              name="Flat File Source"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether zero-length columns are treated as null."
+                  name="RetainNulls">true</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of an output column containing the file name. If no name is specified, no output column containing the file name will be generated."
+                  name="FileNameColumnName"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DFT Stage Customers\Flat File Source.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[Flat_Customers]"
+                  connectionManagerRefId="Package.ConnectionManagers[Flat_Customers]"
+                  name="FlatFileConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output]"
+                  name="Flat File Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[customer_id]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[customer_id]"
+                      length="10"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[customer_id]"
+                      name="customer_id"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[full_name]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[full_name]"
+                      length="100"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[full_name]"
+                      name="full_name"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[email]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[email]"
+                      length="120"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[email]"
+                      name="email"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[phone]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[phone]"
+                      length="20"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[phone]"
+                      name="phone"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[nic_number]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nic_number]"
+                      length="15"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[nic_number]"
+                      name="nic_number"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[address_city]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[address_city]"
+                      length="40"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[address_city]"
+                      name="address_city"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[district]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[district]"
+                      length="40"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[district]"
+                      name="district"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[province]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[province]"
+                      length="40"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[province]"
+                      name="province"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[registration_date]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[registration_date]"
+                      length="12"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[registration_date]"
+                      name="registration_date"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[membership_tier]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[membership_tier]"
+                      length="10"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[membership_tier]"
+                      name="membership_tier"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[customer_status]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[customer_status]"
+                      length="12"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[customer_status]"
+                      name="customer_status"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[last_updated_date]"
+                      dataType="date"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[last_updated_date]"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[last_updated_date]"
+                      name="last_updated_date"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[customer_id]"
+                      codePage="1252"
+                      dataType="str"
+                      length="10"
+                      name="customer_id" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[full_name]"
+                      codePage="1252"
+                      dataType="str"
+                      length="100"
+                      name="full_name" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[email]"
+                      codePage="1252"
+                      dataType="str"
+                      length="120"
+                      name="email" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[phone]"
+                      codePage="1252"
+                      dataType="str"
+                      length="20"
+                      name="phone" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nic_number]"
+                      codePage="1252"
+                      dataType="str"
+                      length="15"
+                      name="nic_number" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[address_city]"
+                      codePage="1252"
+                      dataType="str"
+                      length="40"
+                      name="address_city" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[district]"
+                      codePage="1252"
+                      dataType="str"
+                      length="40"
+                      name="district" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[province]"
+                      codePage="1252"
+                      dataType="str"
+                      length="40"
+                      name="province" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[registration_date]"
+                      codePage="1252"
+                      dataType="str"
+                      length="12"
+                      name="registration_date" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[membership_tier]"
+                      codePage="1252"
+                      dataType="str"
+                      length="10"
+                      name="membership_tier" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[customer_status]"
+                      codePage="1252"
+                      dataType="str"
+                      length="12"
+                      name="customer_status" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[last_updated_date]"
+                      dataType="date"
+                      name="last_updated_date" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Error Output]"
+                  isErrorOut="true"
+                  name="Flat File Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      codePage="1252"
+                      dataType="text"
+                      description="Flat File Source Error Output Column"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      name="Flat File Source Error Output Column" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT Stage Customers\Lookup"
+              componentClassID="Microsoft.Lookup"
+              contactInfo="Lookup;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;6"
+              description="Joins additional columns to the data flow by looking up values in a table. For example, join to the 'employee id' column the employees table to get 'hire date' and 'employee name'. We recommend this transformation when the lookup table can fit into memory."
+              name="Lookup"
+              usesDispositions="true"
+              version="6">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Specifies the SQL statement that generates the lookup table."
+                  expressionType="Notify"
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">SELECT DistrictUpper, District, Province FROM dbo.RefGeography</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies a SQL statement that uses parameters to generate the lookup table."
+                  expressionType="Notify"
+                  name="SqlCommandParam"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from (SELECT DistrictUpper, District, Province FROM dbo.RefGeography) [refTable]
+where [refTable].[DistrictUpper] = ?</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the type of connection used to access the reference dataset."
+                  name="ConnectionType"
+                  typeConverter="LookupConnectionType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the cache type of the lookup table."
+                  name="CacheType"
+                  typeConverter="CacheType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies how the Lookup transformation handles rows without matching entries in the reference data set."
+                  name="NoMatchBehavior"
+                  typeConverter="LookupNoMatchBehavior">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the percentage of the cache that is allocated for rows with no matching entries in the reference dataset."
+                  name="NoMatchCachePercentage">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Maximum Memory Usage for Reference Cache on a 32 bit platform."
+                  name="MaxMemoryUsage">25</property>
+                <property
+                  dataType="System.Int64"
+                  description="Maximum Memory Usage for Reference Cache on a 64 bit platform."
+                  name="MaxMemoryUsage64">25</property>
+                <property
+                  dataType="System.String"
+                  description="Indicates whether to reference metadata in an XML format."
+                  name="ReferenceMetadataXml">&lt;referenceMetadata&gt;&lt;referenceColumns&gt;&lt;referenceColumn name="DistrictUpper" dataType="DT_WSTR" length="40" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="District" dataType="DT_STR" length="40" precision="0" scale="0" codePage="1252"/&gt;&lt;referenceColumn name="Province" dataType="DT_STR" length="40" precision="0" scale="0" codePage="1252"/&gt;&lt;/referenceColumns&gt;&lt;/referenceMetadata&gt;</property>
+                <property
+                  containsID="true"
+                  dataType="System.String"
+                  description="Specifies the list of lineage identifiers that map to the parameters that the SQL statement in the SQLCommand property uses. Entries in the list are separated by semicolons."
+                  name="ParameterMap">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[DistrictKey]};</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Determines whether duplicate keys in the reference data should be treated as errors when full cache mode is used."
+                  name="TreatDuplicateKeysAsError">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DFT Stage Customers\Lookup.Connections[OleDbConnection]"
+                  connectionManagerID="{885AA9E9-63D5-4248-A931-763DA78459CC}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[VoltLanka_DW]"
+                  description="Connection manager used to access lookup data."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DFT Stage Customers\Lookup.Inputs[Lookup Input]"
+                  name="Lookup Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Lookup.Inputs[Lookup Input].Columns[DistrictKey]"
+                      cachedDataType="wstr"
+                      cachedLength="40"
+                      cachedName="DistrictKey"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[DistrictKey]">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table that a column joins."
+                          name="JoinToReferenceColumn">DistrictUpper</property>
+                        <property
+                          dataType="System.Null"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn" />
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT Stage Customers\Lookup.Outputs[Lookup Match Output]"
+                  errorOrTruncationOperation="Lookup"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="Lookup Match Output"
+                  synchronousInputId="Package\DFT Stage Customers\Lookup.Inputs[Lookup Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Lookup.Outputs[Lookup Match Output].Columns[Clean_District]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Copy Column"
+                      length="40"
+                      lineageId="Package\DFT Stage Customers\Lookup.Outputs[Lookup Match Output].Columns[Clean_District]"
+                      name="Clean_District"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn">District</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Lookup.Outputs[Lookup Match Output].Columns[Clean_Province]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Copy Column"
+                      length="40"
+                      lineageId="Package\DFT Stage Customers\Lookup.Outputs[Lookup Match Output].Columns[Clean_Province]"
+                      name="Clean_Province"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn">Province</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT Stage Customers\Lookup.Outputs[Lookup No Match Output]"
+                  description="The Lookup output that handles rows with no matching entries in the reference dataset. Use this output when the NoMatchBehavior property is set to &quot;Send rows with no matching entries to the no match output.&quot;"
+                  exclusionGroup="1"
+                  name="Lookup No Match Output"
+                  synchronousInputId="Package\DFT Stage Customers\Lookup.Inputs[Lookup Input]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DFT Stage Customers\Lookup.Outputs[Lookup Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Lookup Error Output"
+                  synchronousInputId="Package\DFT Stage Customers\Lookup.Inputs[Lookup Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Lookup.Outputs[Lookup Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT Stage Customers\Lookup.Outputs[Lookup Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Lookup.Outputs[Lookup Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT Stage Customers\Lookup.Outputs[Lookup Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT Stage Customers\OLE DB Destination"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="OLE DB Destination"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[stg].[Customer]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DFT Stage Customers\OLE DB Destination.Connections[OleDbConnection]"
+                  connectionManagerID="{885AA9E9-63D5-4248-A931-763DA78459CC}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[VoltLanka_DW]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[customer_id]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="10"
+                      cachedName="customer_id"
+                      externalMetadataColumnId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[CustomerID]"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[customer_id]" />
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[full_name]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="100"
+                      cachedName="full_name"
+                      externalMetadataColumnId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[FullName]"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[full_name]" />
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[email]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="120"
+                      cachedName="email"
+                      externalMetadataColumnId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Email]"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[email]" />
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[phone]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="20"
+                      cachedName="phone"
+                      externalMetadataColumnId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Phone]"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[phone]" />
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[nic_number]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="15"
+                      cachedName="nic_number"
+                      externalMetadataColumnId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[NICNumber]"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[nic_number]" />
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[address_city]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="40"
+                      cachedName="address_city"
+                      externalMetadataColumnId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[City]"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[address_city]" />
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Clean_District]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="40"
+                      cachedName="Clean_District"
+                      externalMetadataColumnId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[District]"
+                      lineageId="Package\DFT Stage Customers\Lookup.Outputs[Lookup Match Output].Columns[Clean_District]" />
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Clean_Province]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="40"
+                      cachedName="Clean_Province"
+                      externalMetadataColumnId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Province]"
+                      lineageId="Package\DFT Stage Customers\Lookup.Outputs[Lookup Match Output].Columns[Clean_Province]" />
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[RegDate]"
+                      cachedDataType="dbDate"
+                      cachedName="RegDate"
+                      externalMetadataColumnId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[RegistrationDate]"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[RegDate]" />
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[membership_tier]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="10"
+                      cachedName="membership_tier"
+                      externalMetadataColumnId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[MembershipTier]"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[membership_tier]" />
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[customer_status]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="12"
+                      cachedName="customer_status"
+                      externalMetadataColumnId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[CustomerStatus]"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[customer_status]" />
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[last_updated_date]"
+                      cachedDataType="date"
+                      cachedName="last_updated_date"
+                      externalMetadataColumnId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[LastUpdatedDate]"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[last_updated_date]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[RowID]"
+                      dataType="i4"
+                      name="RowID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[CustomerID]"
+                      codePage="1252"
+                      dataType="str"
+                      length="10"
+                      name="CustomerID" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[FullName]"
+                      codePage="1252"
+                      dataType="str"
+                      length="100"
+                      name="FullName" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Email]"
+                      codePage="1252"
+                      dataType="str"
+                      length="120"
+                      name="Email" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Phone]"
+                      codePage="1252"
+                      dataType="str"
+                      length="20"
+                      name="Phone" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[NICNumber]"
+                      codePage="1252"
+                      dataType="str"
+                      length="15"
+                      name="NICNumber" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[City]"
+                      codePage="1252"
+                      dataType="str"
+                      length="40"
+                      name="City" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[District]"
+                      codePage="1252"
+                      dataType="str"
+                      length="40"
+                      name="District" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Province]"
+                      codePage="1252"
+                      dataType="str"
+                      length="40"
+                      name="Province" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[RegistrationDate]"
+                      dataType="dbDate"
+                      name="RegistrationDate" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[MembershipTier]"
+                      codePage="1252"
+                      dataType="str"
+                      length="10"
+                      name="MembershipTier" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[CustomerStatus]"
+                      codePage="1252"
+                      dataType="str"
+                      length="12"
+                      name="CustomerStatus" />
+                    <externalMetadataColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[LastUpdatedDate]"
+                      dataType="dbDate"
+                      name="LastUpdatedDate" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT Stage Customers\OLE DB Destination.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DFT Stage Customers\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DFT Stage Customers\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DFT Stage Customers\Union All"
+              componentClassID="Microsoft.UnionAll"
+              contactInfo="Union All;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Combines rows from multiple data flows without sorting. For example, add rows back to a data flow after correction of errors. If sorting is important, we recommend using the Merge transformation."
+              name="Union All"
+              version="1">
+              <inputs>
+                <input
+                  refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 1]"
+                  name="Union All Input 1">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 1].Columns[customer_id]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="10"
+                      cachedName="customer_id"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[customer_id]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[customer_id]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 1].Columns[full_name]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="100"
+                      cachedName="full_name"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[full_name]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[full_name]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 1].Columns[email]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="120"
+                      cachedName="email"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[email]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[email]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 1].Columns[phone]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="20"
+                      cachedName="phone"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[phone]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[phone]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 1].Columns[nic_number]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="15"
+                      cachedName="nic_number"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[nic_number]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[nic_number]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 1].Columns[address_city]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="40"
+                      cachedName="address_city"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[address_city]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[address_city]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 1].Columns[district]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="40"
+                      cachedName="district"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[district]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[district]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 1].Columns[province]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="40"
+                      cachedName="province"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[province]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[province]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 1].Columns[registration_date]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="12"
+                      cachedName="registration_date"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[registration_date]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[registration_date]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 1].Columns[membership_tier]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="10"
+                      cachedName="membership_tier"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[membership_tier]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[membership_tier]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 1].Columns[customer_status]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="12"
+                      cachedName="customer_status"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[customer_status]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[customer_status]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 1].Columns[last_updated_date]"
+                      cachedDataType="date"
+                      cachedName="last_updated_date"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[last_updated_date]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[last_updated_date]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 1].Columns[DistrictKey]"
+                      cachedDataType="wstr"
+                      cachedLength="40"
+                      cachedName="DistrictKey"
+                      lineageId="Package\DFT Stage Customers\Derived Column.Outputs[Derived Column Output].Columns[DistrictKey]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[DistrictKey]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 1].Columns[RegDate]"
+                      cachedDataType="dbDate"
+                      cachedName="RegDate"
+                      lineageId="Package\DFT Stage Customers\DC ISO.Outputs[Derived Column Output].Columns[RegDate]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[RegDate]}</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+                <input
+                  refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 2]"
+                  hasSideEffects="true"
+                  name="Union All Input 2">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 2].Columns[customer_id]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="10"
+                      cachedName="customer_id"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[customer_id]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[customer_id]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 2].Columns[full_name]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="100"
+                      cachedName="full_name"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[full_name]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[full_name]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 2].Columns[email]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="120"
+                      cachedName="email"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[email]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[email]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 2].Columns[phone]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="20"
+                      cachedName="phone"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[phone]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[phone]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 2].Columns[nic_number]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="15"
+                      cachedName="nic_number"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[nic_number]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[nic_number]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 2].Columns[address_city]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="40"
+                      cachedName="address_city"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[address_city]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[address_city]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 2].Columns[district]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="40"
+                      cachedName="district"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[district]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[district]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 2].Columns[province]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="40"
+                      cachedName="province"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[province]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[province]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 2].Columns[registration_date]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="12"
+                      cachedName="registration_date"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[registration_date]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[registration_date]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 2].Columns[membership_tier]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="10"
+                      cachedName="membership_tier"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[membership_tier]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[membership_tier]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 2].Columns[customer_status]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="12"
+                      cachedName="customer_status"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[customer_status]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[customer_status]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 2].Columns[last_updated_date]"
+                      cachedDataType="date"
+                      cachedName="last_updated_date"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[last_updated_date]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[last_updated_date]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 2].Columns[DistrictKey]"
+                      cachedDataType="wstr"
+                      cachedLength="40"
+                      cachedName="DistrictKey"
+                      lineageId="Package\DFT Stage Customers\Derived Column.Outputs[Derived Column Output].Columns[DistrictKey]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[DistrictKey]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 2].Columns[RegDate]"
+                      cachedDataType="dbDate"
+                      cachedName="RegDate"
+                      lineageId="Package\DFT Stage Customers\DC Slash.Outputs[Derived Column Output].Columns[RegDate]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[RegDate]}</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+                <input
+                  refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 3]"
+                  hasSideEffects="true"
+                  name="Union All Input 3">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 3].Columns[customer_id]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="10"
+                      cachedName="customer_id"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[customer_id]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[customer_id]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 3].Columns[full_name]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="100"
+                      cachedName="full_name"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[full_name]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[full_name]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 3].Columns[email]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="120"
+                      cachedName="email"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[email]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[email]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 3].Columns[phone]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="20"
+                      cachedName="phone"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[phone]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[phone]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 3].Columns[nic_number]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="15"
+                      cachedName="nic_number"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[nic_number]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[nic_number]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 3].Columns[address_city]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="40"
+                      cachedName="address_city"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[address_city]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[address_city]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 3].Columns[district]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="40"
+                      cachedName="district"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[district]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[district]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 3].Columns[province]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="40"
+                      cachedName="province"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[province]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[province]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 3].Columns[registration_date]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="12"
+                      cachedName="registration_date"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[registration_date]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[registration_date]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 3].Columns[membership_tier]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="10"
+                      cachedName="membership_tier"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[membership_tier]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[membership_tier]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 3].Columns[customer_status]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="12"
+                      cachedName="customer_status"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[customer_status]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[customer_status]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 3].Columns[last_updated_date]"
+                      cachedDataType="date"
+                      cachedName="last_updated_date"
+                      lineageId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output].Columns[last_updated_date]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[last_updated_date]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 3].Columns[DistrictKey]"
+                      cachedDataType="wstr"
+                      cachedLength="40"
+                      cachedName="DistrictKey"
+                      lineageId="Package\DFT Stage Customers\Derived Column.Outputs[Derived Column Output].Columns[DistrictKey]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[DistrictKey]}</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 3].Columns[RegDate]"
+                      cachedDataType="dbDate"
+                      cachedName="RegDate"
+                      lineageId="Package\DFT Stage Customers\DC MonthName.Outputs[Derived Column Output].Columns[RegDate]">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Output column lineage ID"
+                          name="OutputColumnLineageID">#{Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[RegDate]}</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+                <input
+                  refId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 4]"
+                  dangling="true"
+                  hasSideEffects="true"
+                  name="Union All Input 4">
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1]"
+                  name="Union All Output 1">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[customer_id]"
+                      codePage="1252"
+                      dataType="str"
+                      length="10"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[customer_id]"
+                      name="customer_id" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[full_name]"
+                      codePage="1252"
+                      dataType="str"
+                      length="100"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[full_name]"
+                      name="full_name" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[email]"
+                      codePage="1252"
+                      dataType="str"
+                      length="120"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[email]"
+                      name="email" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[phone]"
+                      codePage="1252"
+                      dataType="str"
+                      length="20"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[phone]"
+                      name="phone" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[nic_number]"
+                      codePage="1252"
+                      dataType="str"
+                      length="15"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[nic_number]"
+                      name="nic_number" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[address_city]"
+                      codePage="1252"
+                      dataType="str"
+                      length="40"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[address_city]"
+                      name="address_city" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[district]"
+                      codePage="1252"
+                      dataType="str"
+                      length="40"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[district]"
+                      name="district" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[province]"
+                      codePage="1252"
+                      dataType="str"
+                      length="40"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[province]"
+                      name="province" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[registration_date]"
+                      codePage="1252"
+                      dataType="str"
+                      length="12"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[registration_date]"
+                      name="registration_date" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[membership_tier]"
+                      codePage="1252"
+                      dataType="str"
+                      length="10"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[membership_tier]"
+                      name="membership_tier" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[customer_status]"
+                      codePage="1252"
+                      dataType="str"
+                      length="12"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[customer_status]"
+                      name="customer_status" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[last_updated_date]"
+                      dataType="date"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[last_updated_date]"
+                      name="last_updated_date" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[DistrictKey]"
+                      dataType="wstr"
+                      length="40"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[DistrictKey]"
+                      name="DistrictKey" />
+                    <outputColumn
+                      refId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[RegDate]"
+                      dataType="dbDate"
+                      lineageId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1].Columns[RegDate]"
+                      name="RegDate" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\DFT Stage Customers.Paths[Derived Column Output]"
+              endId="Package\DFT Stage Customers\Conditional Split.Inputs[Conditional Split Input]"
+              name="Derived Column Output"
+              startId="Package\DFT Stage Customers\Derived Column.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\DFT Stage Customers.Paths[Derived Column Output1]"
+              endId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 1]"
+              name="Derived Column Output"
+              startId="Package\DFT Stage Customers\DC ISO.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\DFT Stage Customers.Paths[Derived Column Output2]"
+              endId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 2]"
+              name="Derived Column Output"
+              startId="Package\DFT Stage Customers\DC Slash.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\DFT Stage Customers.Paths[Derived Column Output3]"
+              endId="Package\DFT Stage Customers\Union All.Inputs[Union All Input 3]"
+              name="Derived Column Output"
+              startId="Package\DFT Stage Customers\DC MonthName.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\DFT Stage Customers.Paths[Flat File Source Output]"
+              endId="Package\DFT Stage Customers\Derived Column.Inputs[Derived Column Input]"
+              name="Flat File Source Output"
+              startId="Package\DFT Stage Customers\Flat File Source.Outputs[Flat File Source Output]" />
+            <path
+              refId="Package\DFT Stage Customers.Paths[ISO]"
+              endId="Package\DFT Stage Customers\DC ISO.Inputs[Derived Column Input]"
+              name="ISO"
+              startId="Package\DFT Stage Customers\Conditional Split.Outputs[ISO]" />
+            <path
+              refId="Package\DFT Stage Customers.Paths[Lookup Match Output]"
+              endId="Package\DFT Stage Customers\OLE DB Destination.Inputs[OLE DB Destination Input]"
+              name="Lookup Match Output"
+              startId="Package\DFT Stage Customers\Lookup.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\DFT Stage Customers.Paths[MonthName]"
+              endId="Package\DFT Stage Customers\DC MonthName.Inputs[Derived Column Input]"
+              name="MonthName"
+              startId="Package\DFT Stage Customers\Conditional Split.Outputs[MonthName]" />
+            <path
+              refId="Package\DFT Stage Customers.Paths[Slash]"
+              endId="Package\DFT Stage Customers\DC Slash.Inputs[Derived Column Input]"
+              name="Slash"
+              startId="Package\DFT Stage Customers\Conditional Split.Outputs[Slash]" />
+            <path
+              refId="Package\DFT Stage Customers.Paths[Union All Output 1]"
+              endId="Package\DFT Stage Customers\Lookup.Inputs[Lookup Input]"
+              name="Union All Output 1"
+              startId="Package\DFT Stage Customers\Union All.Outputs[Union All Output 1]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Run SCD2 procedure"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{586BA941-8452-4B0A-8C02-105DDE0E7381}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Run SCD2 procedure"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{885AA9E9-63D5-4248-A931-763DA78459CC}"
+          SQLTask:SqlStatementSource="EXEC dbo.usp_Load_DimCustomer;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Truncate stg Customer"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{250343A2-31CA-4218-9502-F58B56BD51A9}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Truncate stg Customer"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2022; © 2022 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{885AA9E9-63D5-4248-A931-763DA78459CC}"
+          SQLTask:SqlStatementSource="TRUNCATE TABLE stg.Customer;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint]"
+      DTS:CreationName=""
+      DTS:DTSID="{AEE4A52A-A3A5-43E7-BF3F-C9B871F2BEB8}"
+      DTS:From="Package\Truncate stg Customer"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint"
+      DTS:To="Package\DFT Stage Customers" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 1]"
+      DTS:CreationName=""
+      DTS:DTSID="{E7CF20C7-12DF-49DF-A13B-39FCF50BC551}"
+      DTS:From="Package\DFT Stage Customers"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 1"
+      DTS:To="Package\Run SCD2 procedure" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="181,42"
+          Id="Package\DFT Stage Customers"
+          TopLeft="182,175" />
+        <NodeLayout
+          Size="177,42"
+          Id="Package\Run SCD2 procedure"
+          TopLeft="253,274" />
+        <NodeLayout
+          Size="186,42"
+          Id="Package\Truncate stg Customer"
+          TopLeft="122,82" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint]"
+          TopLeft="215,124">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="57.5,51"
+              Start="0,0"
+              End="57.5,43.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,21.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,21.5"
+                    Point2="0,25.5"
+                    Point3="4,25.5" />
+                  <mssgle:LineSegment
+                    End="53.5,25.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="53.5,25.5"
+                    Point2="57.5,25.5"
+                    Point3="57.5,29.5" />
+                  <mssgle:LineSegment
+                    End="57.5,43.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 1]"
+          TopLeft="272.5,217">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="62,57"
+              Start="0,0"
+              End="62,49.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,24.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,24.5"
+                    Point2="0,28.5"
+                    Point3="4,28.5" />
+                  <mssgle:LineSegment
+                    End="58,28.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="58,28.5"
+                    Point2="62,28.5"
+                    Point3="62,32.5" />
+                  <mssgle:LineSegment
+                    End="62,49.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\DFT Stage Customers">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="154,42"
+          Id="Package\DFT Stage Customers\Derived Column"
+          TopLeft="189,190" />
+        <NodeLayout
+          Size="171,42"
+          Id="Package\DFT Stage Customers\OLE DB Destination"
+          TopLeft="365,673" />
+        <NodeLayout
+          Size="153,42"
+          Id="Package\DFT Stage Customers\DC MonthName"
+          TopLeft="505,383" />
+        <NodeLayout
+          Size="151,42"
+          Id="Package\DFT Stage Customers\Flat File Source"
+          TopLeft="140,76" />
+        <NodeLayout
+          Size="121,42"
+          Id="Package\DFT Stage Customers\Union All"
+          TopLeft="325,496" />
+        <NodeLayout
+          Size="121,42"
+          Id="Package\DFT Stage Customers\DC Slash"
+          TopLeft="311,384" />
+        <NodeLayout
+          Size="113,42"
+          Id="Package\DFT Stage Customers\Lookup"
+          TopLeft="342,589" />
+        <NodeLayout
+          Size="155,42"
+          Id="Package\DFT Stage Customers\Conditional Split"
+          TopLeft="247,277" />
+        <NodeLayout
+          Size="113,42"
+          Id="Package\DFT Stage Customers\DC ISO"
+          TopLeft="106,370" />
+        <EdgeLayout
+          Id="Package\DFT Stage Customers.Paths[Union All Output 1]"
+          TopLeft="385.5,538">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="13,51"
+              Start="0,0"
+              End="13,43.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,21.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,21.5"
+                    Point2="0,25.5"
+                    Point3="4,25.5" />
+                  <mssgle:LineSegment
+                    End="9,25.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="9,25.5"
+                    Point2="13,25.5"
+                    Point3="13,29.5" />
+                  <mssgle:LineSegment
+                    End="13,43.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT Stage Customers.Paths[Slash]"
+          TopLeft="349,319">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="22.5,65"
+              Start="0,0"
+              End="22.5,57.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,22.3984674329502" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,22.3984674329502"
+                    Point2="0,26.3984674329502"
+                    Point3="4,26.3984674329502" />
+                  <mssgle:LineSegment
+                    End="18.5,26.3984674329502" />
+                  <mssgle:CubicBezierSegment
+                    Point1="18.5,26.3984674329502"
+                    Point2="22.5,26.3984674329502"
+                    Point3="22.5,30.3984674329502" />
+                  <mssgle:LineSegment
+                    End="22.5,57.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-0.82259765625,31.3984674329502,24.1451953125,9.7490234375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT Stage Customers.Paths[MonthName]"
+          TopLeft="361.25,319">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="220.25,64"
+              Start="0,0"
+              End="220.25,56.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,18.0549682875264" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,18.0549682875264"
+                    Point2="0,22.0549682875264"
+                    Point3="4,22.0549682875264" />
+                  <mssgle:LineSegment
+                    End="216.25,22.0549682875264" />
+                  <mssgle:CubicBezierSegment
+                    Point1="216.25,22.0549682875264"
+                    Point2="220.25,22.0549682875264"
+                    Point3="220.25,26.0549682875264" />
+                  <mssgle:LineSegment
+                    End="220.25,56.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="83.01365234375,27.0549682875264,54.2226953125,9.7490234375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT Stage Customers.Paths[Lookup Match Output]"
+          TopLeft="398.5,631">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="52,42"
+              Start="0,0"
+              End="52,34.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,17" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,17"
+                    Point2="0,21"
+                    Point3="4,21" />
+                  <mssgle:LineSegment
+                    End="48,21" />
+                  <mssgle:CubicBezierSegment
+                    Point1="48,21"
+                    Point2="52,21"
+                    Point3="52,25" />
+                  <mssgle:LineSegment
+                    End="52,34.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-22.19138671875,26,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT Stage Customers.Paths[ISO]"
+          TopLeft="324.5,319">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-162,51"
+              Start="0,0"
+              End="-162,43.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,21.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,21.5"
+                    Point2="0,25.5"
+                    Point3="-4,25.5" />
+                  <mssgle:LineSegment
+                    End="-158,25.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-158,25.5"
+                    Point2="-162,25.5"
+                    Point3="-162,29.5" />
+                  <mssgle:LineSegment
+                    End="-162,43.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-89.7994140625,30.5,17.598828125,9.5732421875"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT Stage Customers.Paths[Flat File Source Output]"
+          TopLeft="215.5,118">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="50.5,72"
+              Start="0,0"
+              End="50.5,64.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,32" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,32"
+                    Point2="0,36"
+                    Point3="4,36" />
+                  <mssgle:LineSegment
+                    End="46.5,36" />
+                  <mssgle:CubicBezierSegment
+                    Point1="46.5,36"
+                    Point2="50.5,36"
+                    Point3="50.5,40" />
+                  <mssgle:LineSegment
+                    End="50.5,64.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT Stage Customers.Paths[Derived Column Output3]"
+          TopLeft="581.5,425">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-167.75,71"
+              Start="0,0"
+              End="-167.75,63.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,42.3126684636119" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,42.3126684636119"
+                    Point2="0,46.3126684636119"
+                    Point3="-4,46.3126684636119" />
+                  <mssgle:LineSegment
+                    End="-163.75,46.3126684636119" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-163.75,46.3126684636119"
+                    Point2="-167.75,46.3126684636119"
+                    Point3="-167.75,50.3126684636119" />
+                  <mssgle:LineSegment
+                    End="-167.75,63.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT Stage Customers.Paths[Derived Column Output2]"
+          TopLeft="371.5,426">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="32.8333333333333,70"
+              Start="0,0"
+              End="32.8333333333333,62.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,37.4518760195758" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,37.4518760195758"
+                    Point2="0,41.4518760195758"
+                    Point3="4,41.4518760195758" />
+                  <mssgle:LineSegment
+                    End="28.8333333333333,41.4518760195758" />
+                  <mssgle:CubicBezierSegment
+                    Point1="28.8333333333333,41.4518760195758"
+                    Point2="32.8333333333333,41.4518760195758"
+                    Point3="32.8333333333333,45.4518760195758" />
+                  <mssgle:LineSegment
+                    End="32.8333333333333,62.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT Stage Customers.Paths[Derived Column Output1]"
+          TopLeft="162.5,412">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="223,84"
+              Start="0,0"
+              End="223,76.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,38" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,38"
+                    Point2="0,42"
+                    Point3="4,42" />
+                  <mssgle:LineSegment
+                    End="219,42" />
+                  <mssgle:CubicBezierSegment
+                    Point1="219,42"
+                    Point2="223,42"
+                    Point3="223,46" />
+                  <mssgle:LineSegment
+                    End="223,76.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DFT Stage Customers.Paths[Derived Column Output]"
+          TopLeft="266,232">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="58.5,45"
+              Start="0,0"
+              End="58.5,37.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,18.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,18.5"
+                    Point2="0,22.5"
+                    Point3="4,22.5" />
+                  <mssgle:LineSegment
+                    End="54.5,22.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="54.5,22.5"
+                    Point2="58.5,22.5"
+                    Point3="58.5,26.5" />
+                  <mssgle:LineSegment
+                    End="58.5,37.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT Stage Customers\OLE DB Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DFT Stage Customers\Lookup">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string"></Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:string">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
